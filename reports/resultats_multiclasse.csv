@@ -1,0 +1,4 @@
+Modèle,Accuracy,Precision (macro),Recall (macro),F1 (macro),Temps (s)
+Régression logistique,0.9667,0.6569,0.9548,0.6987,60.2
+Arbre de décision,0.9983,0.9211,0.9298,0.9251,1.5
+Random Forest,0.9989,0.9609,0.9741,0.9671,5.5

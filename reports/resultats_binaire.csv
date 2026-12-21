@@ -1,0 +1,4 @@
+Modèle,Accuracy,Precision,Recall,F1,Temps (s)
+Régression logistique,0.7519,0.9171,0.6203,0.74,6.9
+Arbre de décision,0.7854,0.9648,0.6467,0.7743,2.8
+Random Forest,0.7645,0.967,0.6071,0.7459,6.7
